@@ -1,0 +1,15 @@
+# KiCad backup and temporary files
+*.bak
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*~*
+*.lck
+_autosave-*
+*.tmp
+
+# KiCad ERC and DRC log files
+*.rpt
+
+
+.history
