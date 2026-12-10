@@ -1,0 +1,3822 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4493b00b-6183-46f9-a3ab-d4a6b8aa3f32")
+	(paper "A4")
+	(lib_symbols
+		(symbol "CustomSymbols:AD9361BBCZ"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -20.3353 99.1345 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "AD9361BBCZ"
+				(at 7.366 100.076 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "AD9361BBCZ:BGA144C80P12X12_1000X1000X170"
+				(at 4.826 105.664 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "RF Agile Transceiver"
+				(at -9.144 110.49 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Analog Devices"
+				(at -11.176 115.57 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "AD9361BBCZ"
+				(at -12.7 113.03 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "CSPBGA -144 Analog Devices"
+				(at -4.572 107.95 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/AD9361BBCZ/Analog+Devices/view-part/"
+				(at 17.78 103.378 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AD9361BBCZ_1_0"
+				(rectangle
+					(start -20.32 99.06)
+					(end 20.32 -48.26)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at 25.4 53.34 180)
+					(length 5.08)
+					(name "RX2A_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 25.4 50.8 180)
+					(length 5.08)
+					(name "RX2A_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 25.4 15.24 180)
+					(length 5.08)
+					(name "TX_MON2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 30.48 180)
+					(length 5.08)
+					(name "TX2A_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 27.94 180)
+					(length 5.08)
+					(name "TX2A_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 22.86 180)
+					(length 5.08)
+					(name "TX2B_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 20.32 180)
+					(length 5.08)
+					(name "TX2B_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 25.4 10.16 180)
+					(length 5.08)
+					(name "TX_EXT_LO_IN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 -17.78 180)
+					(length 5.08)
+					(name "AUXDAC1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 -12.7 180)
+					(length 5.08)
+					(name "GPO_3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 -10.16 180)
+					(length 5.08)
+					(name "GPO_2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 -7.62 180)
+					(length 5.08)
+					(name "GPO_1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 -5.08 180)
+					(length 5.08)
+					(name "GPO_0"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 25.4 35.56 180)
+					(length 5.08)
+					(name "RX2C_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "C1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 -20.32 180)
+					(length 5.08)
+					(name "AUXDAC2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "C3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 -45.72 0)
+					(length 5.08)
+					(name "TEST/EN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "C4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 -33.02 0)
+					(length 5.08)
+					(name "CTRL_IN0"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "C5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 -35.56 0)
+					(length 5.08)
+					(name "CTRL_IN1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "C6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 25.4 38.1 180)
+					(length 5.08)
+					(name "RX2C_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "D1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 -27.94 180)
+					(length 5.08)
+					(name "CTRL_OUT0"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "D4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 -40.64 0)
+					(length 5.08)
+					(name "CTRL_IN3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "D5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 -38.1 0)
+					(length 5.08)
+					(name "CTRL_IN2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "D6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 27.94 0)
+					(length 5.08)
+					(name "P0_D9/TX_D4_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "D7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 33.02 0)
+					(length 5.08)
+					(name "P0_D7/TX_D3_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "D8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 38.1 0)
+					(length 5.08)
+					(name "P0_D5/TX_D2_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "D9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 43.18 0)
+					(length 5.08)
+					(name "P0_D3/TX_D1_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "D10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 48.26 0)
+					(length 5.08)
+					(name "P0_D1/TX_D0_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "D11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 25.4 43.18 180)
+					(length 5.08)
+					(name "RX2B_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "E1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 -30.48 180)
+					(length 5.08)
+					(name "CTRL_OUT1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "E4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 -33.02 180)
+					(length 5.08)
+					(name "CTRL_OUT2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "E5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 -35.56 180)
+					(length 5.08)
+					(name "CTRL_OUT3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "E6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 22.86 0)
+					(length 5.08)
+					(name "P0_D11/TX_D5_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "E7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 30.48 0)
+					(length 5.08)
+					(name "P0_D8/TX_D4_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "E8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 35.56 0)
+					(length 5.08)
+					(name "P0_D6/TX_D3_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "E9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 40.64 0)
+					(length 5.08)
+					(name "P0_D4/TX_D2_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "E10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 45.72 0)
+					(length 5.08)
+					(name "P0_D2/TX_D1_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "E11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 50.8 0)
+					(length 5.08)
+					(name "P0_D0/TX_D0_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "E12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 25.4 45.72 180)
+					(length 5.08)
+					(name "RX2B_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "F1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 -43.18 180)
+					(length 5.08)
+					(name "CTRL_OUT6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "F4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 -40.64 180)
+					(length 5.08)
+					(name "CTRL_OUT5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "F5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 -38.1 180)
+					(length 5.08)
+					(name "CTRL_OUT4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "F6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 25.4 0)
+					(length 5.08)
+					(name "P0_D10/TX_D5_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "F8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input clock
+					(at -25.4 73.66 0)
+					(length 5.08)
+					(name "FB_CLK_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "F10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 25.4 7.62 180)
+					(length 5.08)
+					(name "RX_EXT_LO_IN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 -45.72 180)
+					(length 5.08)
+					(name "CTRL_OUT7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 91.44 0)
+					(length 5.08)
+					(name "EN_AGC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 93.98 0)
+					(length 5.08)
+					(name "ENABLE"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 15.24 0)
+					(length 5.08)
+					(name "RX_FRAME_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 17.78 0)
+					(length 5.08)
+					(name "RX_FRAME_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -25.4 55.88 0)
+					(length 5.08)
+					(name "TX_FRAME_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input clock
+					(at -25.4 71.12 0)
+					(length 5.08)
+					(name "FB_CLK_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input clock
+					(at -25.4 78.74 0)
+					(length 5.08)
+					(name "DATA_CLK_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 25.4 86.36 180)
+					(length 5.08)
+					(name "RX1B_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "H1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 60.96 0)
+					(length 5.08)
+					(name "TXNRX"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "H4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 63.5 0)
+					(length 5.08)
+					(name "SYNC_IN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "H5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -25.4 -15.24 0)
+					(length 5.08)
+					(name "P1_D11/RX_D5_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "H8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -25.4 53.34 0)
+					(length 5.08)
+					(name "TX_FRAME_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "H9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input clock
+					(at -25.4 76.2 0)
+					(length 5.08)
+					(name "DATA_CLK_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "H11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 25.4 88.9 180)
+					(length 5.08)
+					(name "RX1B_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "J1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 -22.86 0)
+					(length 5.08)
+					(name "SPI_DI"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "J4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input clock
+					(at -25.4 -27.94 0)
+					(length 5.08)
+					(name "SPI_CLK"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "J5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output clock
+					(at -25.4 68.58 0)
+					(length 5.08)
+					(name "CLK_OUT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "J6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -25.4 -12.7 0)
+					(length 5.08)
+					(name "P1_D10/RX_D5_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "J7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -25.4 -10.16 0)
+					(length 5.08)
+					(name "P1_D9/RX_D4_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "J8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -25.4 -5.08 0)
+					(length 5.08)
+					(name "P1_D7/RX_D3_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "J9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -25.4 0 0)
+					(length 5.08)
+					(name "P1_D5/RX_D2_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "J10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -25.4 5.08 0)
+					(length 5.08)
+					(name "P1_D3/RX_D1_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "J11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -25.4 10.16 0)
+					(length 5.08)
+					(name "P1_D1/RX_D0_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "J12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 25.4 78.74 180)
+					(length 5.08)
+					(name "RX1C_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "K1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 96.52 0)
+					(length 5.08)
+					(name "~{RESETB}"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "K5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 -20.32 0)
+					(length 5.08)
+					(name "~{SPI_ENB}"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "K6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -25.4 -7.62 0)
+					(length 5.08)
+					(name "P1_D8/RX_D4_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "K7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -25.4 -2.54 0)
+					(length 5.08)
+					(name "P1_D6/RX_D3_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "K8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -25.4 2.54 0)
+					(length 5.08)
+					(name "P1_D4/RX_D2_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "K9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -25.4 7.62 0)
+					(length 5.08)
+					(name "P1_D2/RX_D1_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "K10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -25.4 12.7 0)
+					(length 5.08)
+					(name "P1_D0/RX_D0_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "K11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 25.4 81.28 180)
+					(length 5.08)
+					(name "RX1C_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "L1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 25.4 2.54 180)
+					(length 5.08)
+					(name "RBIAS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "L4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 25.4 -22.86 180)
+					(length 5.08)
+					(name "AUXADC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "L5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -25.4 -25.4 0)
+					(length 5.08)
+					(name "SPI_DO"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "L6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 25.4 93.98 180)
+					(length 5.08)
+					(name "RX1A_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "M1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 25.4 96.52 180)
+					(length 5.08)
+					(name "RX1A_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "M2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 25.4 58.42 180)
+					(length 5.08)
+					(name "TX_MON1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "M5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 71.12 180)
+					(length 5.08)
+					(name "TX1A_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "M7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 73.66 180)
+					(length 5.08)
+					(name "TX1A_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "M8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 63.5 180)
+					(length 5.08)
+					(name "TX1B_P"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "M9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 66.04 180)
+					(length 5.08)
+					(name "TX1B_N"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "M10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 83.82 0)
+					(length 5.08)
+					(name "XTALP"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "M11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -25.4 86.36 0)
+					(length 5.08)
+					(name "XTALN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "M12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(symbol "AD9361BBCZ_2_0"
+				(rectangle
+					(start -20.32 99.06)
+					(end 20.32 20.32)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_in line
+					(at 25.4 48.26 180)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 50.8 180)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 96.52 180)
+					(length 5.08)
+					(name "VDDA1P1_TX_VCO"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "A11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 55.88 0)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 58.42 0)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 96.52 0)
+					(length 5.08)
+					(name "VDD_GPO"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 88.9 180)
+					(length 5.08)
+					(name "VDDA1P3_TX_LO"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 83.82 180)
+					(length 5.08)
+					(name "VDDA1P3_TX_VCO_LDO"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 60.96 180)
+					(length 5.08)
+					(name "TX_VCO_LDO_OUT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 45.72 180)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "B12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 53.34 180)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "C2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 43.18 180)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "C7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 40.64 180)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "C8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 38.1 180)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "C9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 33.02 180)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "C10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 53.34 0)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "C11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 50.8 0)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "C12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 73.66 180)
+					(length 5.08)
+					(name "VDDA1P3_RX_RF"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "D2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 71.12 180)
+					(length 5.08)
+					(name "VDDA1P3_RX_TX"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "D3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 76.2 0)
+					(length 5.08)
+					(name "VSSD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "D12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 86.36 180)
+					(length 5.08)
+					(name "VDDA1P3_RX_LO"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "E2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 66.04 180)
+					(length 5.08)
+					(name "VDDA1P3_TX_LO_BUFFER"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "E3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 81.28 180)
+					(length 5.08)
+					(name "VDDA1P3_RX_VCO_LDO"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "F2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 48.26 0)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "F3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 68.58 0)
+					(length 5.08)
+					(name "VSSD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "F7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 81.28 0)
+					(length 5.08)
+					(name "VSSD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "F9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 63.5 0)
+					(length 5.08)
+					(name "VSSD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "F11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 91.44 0)
+					(length 5.08)
+					(name "VDDD1P3_DIG"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "F12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 25.4 58.42 180)
+					(length 5.08)
+					(name "RX_VCO_LDO_OUT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 93.98 180)
+					(length 5.08)
+					(name "VDDA1P1_RX_VCO"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 71.12 0)
+					(length 5.08)
+					(name "VSSD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 45.72 0)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "H2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 43.18 0)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "H3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 40.64 0)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "H6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 66.04 0)
+					(length 5.08)
+					(name "VSSD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "H7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 73.66 0)
+					(length 5.08)
+					(name "VSSD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "H10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 86.36 0)
+					(length 5.08)
+					(name "VDD_INTERFACE"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "H12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 30.48 180)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "J2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 76.2 180)
+					(length 5.08)
+					(name "VDDA1P3_RX_SYNTH"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "J3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 27.94 180)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "K2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 78.74 180)
+					(length 5.08)
+					(name "VDDA1P3_TX_SYNTH"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "K3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 68.58 180)
+					(length 5.08)
+					(name "VDDA1P3_BB"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "K4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 78.74 0)
+					(length 5.08)
+					(name "VSSD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "K12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 35.56 180)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "L2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 25.4 180)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "L3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 25.4 22.86 180)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "L7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 25.4 0)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "L8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 22.86 0)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "L9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 38.1 0)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "L10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 35.56 0)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "L11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 33.02 0)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "L12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 30.48 0)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "M4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -25.4 27.94 0)
+					(length 5.08)
+					(name "VSSA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "M6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "CustomSymbols:AD9361BBCZ")
+		(at 137.16 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a835e433-7388-42e3-bc53-ab7837194e5a")
+		(property "Reference" "U1"
+			(at 137.16 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AD9361BBCZ"
+			(at 137.16 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "AD9361BBCZ:BGA144C80P12X12_1000X1000X170"
+			(at 141.986 21.336 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RF Agile Transceiver"
+			(at 128.016 16.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Analog Devices"
+			(at 125.984 11.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "AD9361BBCZ"
+			(at 124.46 13.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "CSPBGA -144 Analog Devices"
+			(at 132.588 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/AD9361BBCZ/Analog+Devices/view-part/"
+			(at 154.94 23.622 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "H2"
+			(uuid "a0ca3dec-6154-401f-ab61-2c3f2b40d579")
+		)
+		(pin "L2"
+			(uuid "0706b7fe-14ac-4ac7-9f23-ba2c2d35bc7d")
+		)
+		(pin "J4"
+			(uuid "207ea202-ded3-4f45-a09d-91c0be0b4009")
+		)
+		(pin "H9"
+			(uuid "5c483ae1-294f-4dec-a808-a4169b32b53f")
+		)
+		(pin "J3"
+			(uuid "124e7ccb-37c4-4a61-aa9f-df0d6dea1fbe")
+		)
+		(pin "H1"
+			(uuid "b5b8f90a-0219-480a-95ad-a8eb8cad357b")
+		)
+		(pin "D2"
+			(uuid "e66df4a1-a781-4bcf-936b-1b29985a32ac")
+		)
+		(pin "E5"
+			(uuid "d14d1280-8e24-41d9-ac72-2e48e395a6f0")
+		)
+		(pin "M8"
+			(uuid "bacdb7b5-b9d1-4c8b-9f1c-444fb941b2e5")
+		)
+		(pin "G11"
+			(uuid "8671fa55-39c6-4a53-b9e7-85ff67ec3443")
+		)
+		(pin "G7"
+			(uuid "361894f0-ec93-41d9-bee8-8e1009690664")
+		)
+		(pin "K2"
+			(uuid "0edbed18-466e-4cec-8f8c-26b5130c1f07")
+		)
+		(pin "F12"
+			(uuid "c0ca09f6-a900-4a7a-b24f-cdffa200cdbe")
+		)
+		(pin "D5"
+			(uuid "1bfcff39-8369-408f-9d50-413e355b6408")
+		)
+		(pin "D9"
+			(uuid "3c06518b-4e74-4b1f-a7b4-5b65dce8b87e")
+		)
+		(pin "L8"
+			(uuid "e700a799-65f0-4bbf-aa06-478b89f98304")
+		)
+		(pin "A7"
+			(uuid "3acb9342-3763-4c26-9e59-b54440c8e540")
+		)
+		(pin "A5"
+			(uuid "96b138f4-447d-4a87-bfbb-49034d06aaa3")
+		)
+		(pin "A2"
+			(uuid "46f2f6da-9fc2-42a9-9ae8-6b88149528d5")
+		)
+		(pin "A1"
+			(uuid "4277a9c8-d076-400e-a793-bf50dfb4c20c")
+		)
+		(pin "L11"
+			(uuid "ffe2d5b9-e7c2-435c-ab2a-4142e9950416")
+		)
+		(pin "C6"
+			(uuid "db381473-649f-4842-af79-e28fc50cb641")
+		)
+		(pin "D1"
+			(uuid "e0b93189-b670-4d27-9526-ae27d624ccd8")
+		)
+		(pin "D6"
+			(uuid "7f956c81-a107-41c3-aa3f-60a058e6ea36")
+		)
+		(pin "B11"
+			(uuid "d3e2742d-09ba-468a-9555-825d2f934881")
+		)
+		(pin "M2"
+			(uuid "1b193501-787a-4533-8019-622dac088049")
+		)
+		(pin "E11"
+			(uuid "f2c87815-05da-48f2-8db1-a773c16917ad")
+		)
+		(pin "L10"
+			(uuid "a8f02a3c-8291-42ca-8a69-2c347d9b022d")
+		)
+		(pin "L9"
+			(uuid "7f7e7712-6abd-4bfa-983a-90e5384c76e3")
+		)
+		(pin "G2"
+			(uuid "8db4e69d-4c08-46c6-95cc-3b0028d8a235")
+		)
+		(pin "L4"
+			(uuid "1b98bb67-62a9-4f43-ac01-82469186c66d")
+		)
+		(pin "F6"
+			(uuid "ccfd41a8-1b29-4fa6-a16c-7a1c1f8bc0fd")
+		)
+		(pin "H3"
+			(uuid "1c960c85-816b-4417-a591-383708072162")
+		)
+		(pin "B4"
+			(uuid "8024c1b3-3b67-42ee-ac2b-1dfc5862ead2")
+		)
+		(pin "K3"
+			(uuid "499cf6e3-ed43-4a66-8964-d57d1d8653c6")
+		)
+		(pin "C3"
+			(uuid "239949a3-e199-4d52-9a32-b04e737d9548")
+		)
+		(pin "C8"
+			(uuid "312a1044-dd9e-49ec-bb23-53ab08bbf6db")
+		)
+		(pin "F4"
+			(uuid "601995ec-98be-4f24-97a1-89646bfe76ed")
+		)
+		(pin "J9"
+			(uuid "b628e0e2-b65c-4d30-9462-26bc6d644774")
+		)
+		(pin "M1"
+			(uuid "8a791a9e-bbec-4cb4-8c52-d25b7a6ba3d7")
+		)
+		(pin "F10"
+			(uuid "a274ec70-a421-4b27-a605-2adb7e03e6fc")
+		)
+		(pin "E10"
+			(uuid "008db843-2292-4a06-9645-5c175567c033")
+		)
+		(pin "K9"
+			(uuid "533fd963-d879-4364-a7d4-3b08b0974ca0")
+		)
+		(pin "L12"
+			(uuid "e6689c31-6160-435f-86bf-37bd01631da7")
+		)
+		(pin "K11"
+			(uuid "d4a614ee-4446-4d50-a1d5-d9b0dc232bd9")
+		)
+		(pin "H5"
+			(uuid "5af93b9e-f7ab-486b-9038-9e8f03213289")
+		)
+		(pin "H12"
+			(uuid "5367021d-62df-4205-affc-c8fea88cc108")
+		)
+		(pin "J5"
+			(uuid "48d4af52-e39d-436e-8c90-c4d264897be6")
+		)
+		(pin "M11"
+			(uuid "bc6f44c6-26fa-4d23-9048-6b31226cf90a")
+		)
+		(pin "M4"
+			(uuid "120c450c-0736-42d2-9c56-d10239212f05")
+		)
+		(pin "E12"
+			(uuid "8529225d-464f-429b-b059-4ed938ce2794")
+		)
+		(pin "A11"
+			(uuid "59ef6507-3d56-445e-946a-0b744689cff2")
+		)
+		(pin "E3"
+			(uuid "0fc071eb-2c1d-4cc7-ac9f-9b3af55c0ea5")
+		)
+		(pin "A4"
+			(uuid "95351b32-2abd-4210-b23b-bb831821f1b0")
+		)
+		(pin "F11"
+			(uuid "6bad06d4-b8c6-4e74-a264-c515d17c16b3")
+		)
+		(pin "B1"
+			(uuid "9d5afea6-39c3-40ff-bd94-9c742ae860e1")
+		)
+		(pin "H6"
+			(uuid "f1dc29e7-ec97-4fba-b8d7-379de01698a6")
+		)
+		(pin "D10"
+			(uuid "64891946-e833-424c-82b0-db3a36dd59e4")
+		)
+		(pin "B10"
+			(uuid "eb2c3c4b-3640-4f30-962a-56ec65605d1d")
+		)
+		(pin "G8"
+			(uuid "bead674b-181f-41af-9f6b-755fed899adf")
+		)
+		(pin "E2"
+			(uuid "b1b0b3ae-1dbe-4537-b8cc-20e7d468837f")
+		)
+		(pin "C5"
+			(uuid "0cf8274c-cfe8-46e1-a5c0-cf24d34f2ae6")
+		)
+		(pin "A6"
+			(uuid "4ca3a421-0db3-46c7-9cc9-c415e562f2d7")
+		)
+		(pin "F5"
+			(uuid "4aae5809-eb1e-40fb-bd63-88db8fa1efba")
+		)
+		(pin "D8"
+			(uuid "2b1665d8-3799-4051-bba1-68a41d47fe43")
+		)
+		(pin "G9"
+			(uuid "bf1aabe4-4e5f-413c-8d66-2293a1f1190d")
+		)
+		(pin "K10"
+			(uuid "324c7fb2-0fb2-4f5b-86e3-57ebd06d55f3")
+		)
+		(pin "A12"
+			(uuid "e3f13d42-6bfe-4fb1-8298-e118d845d489")
+		)
+		(pin "K8"
+			(uuid "2c5212b6-7d9d-4670-9a47-bb4fe40aba68")
+		)
+		(pin "K7"
+			(uuid "dede4213-b895-4272-b0c1-fc4fbc6c264c")
+		)
+		(pin "K12"
+			(uuid "65f6606a-084a-4663-a5a0-6b012b0cc023")
+		)
+		(pin "C9"
+			(uuid "53998e95-065d-436f-b569-dfc580025bbc")
+		)
+		(pin "C10"
+			(uuid "1ac2e755-dcdc-4f03-8027-a5ae1585532f")
+		)
+		(pin "C1"
+			(uuid "6a88df06-3849-4c46-9986-64a862aeb267")
+		)
+		(pin "A9"
+			(uuid "81b32933-bda2-4f73-bfd1-50afef3ecc24")
+		)
+		(pin "A8"
+			(uuid "1e1091a8-b408-427d-b561-e484bce7aa88")
+		)
+		(pin "L7"
+			(uuid "992b4e24-c551-448a-ab5a-e35ce466a35c")
+		)
+		(pin "E1"
+			(uuid "29988b17-f663-4512-a64a-3e479616bdda")
+		)
+		(pin "K6"
+			(uuid "13d846b1-6f44-49ab-8af7-8864c11e3bcc")
+		)
+		(pin "F7"
+			(uuid "408d99f0-fdef-4e5a-b122-cad7e5780cad")
+		)
+		(pin "D3"
+			(uuid "4e7a104d-7ef4-40eb-92a9-0b30a3feae11")
+		)
+		(pin "D11"
+			(uuid "7282dd18-bc14-44e3-85b0-cbf6b0c9588d")
+		)
+		(pin "B9"
+			(uuid "768d54e3-f50f-429c-b24f-998b23f56780")
+		)
+		(pin "B8"
+			(uuid "31989050-b96b-4467-b7d1-f43d94a8266a")
+		)
+		(pin "L5"
+			(uuid "55dfd455-4fad-41e3-9b68-5cfb54ca1cda")
+		)
+		(pin "F1"
+			(uuid "52db564b-8e35-46eb-91c6-5b2f89056dd3")
+		)
+		(pin "J12"
+			(uuid "bb04a388-c850-497b-b420-6112467c60d0")
+		)
+		(pin "G10"
+			(uuid "eae1d883-2d89-42c8-9d87-9af9ec140387")
+		)
+		(pin "H7"
+			(uuid "8e317eb8-8ee4-4d1d-9cd5-b4250b8aaea7")
+		)
+		(pin "J11"
+			(uuid "66d0f603-506f-4a84-b09d-07d20c39e65e")
+		)
+		(pin "D12"
+			(uuid "400aa975-6de5-4568-acb3-dfc9a5124b8a")
+		)
+		(pin "D7"
+			(uuid "bd205fc0-2f90-42ce-b4ac-159f7b508dae")
+		)
+		(pin "C4"
+			(uuid "0cf5e98d-2bda-4514-8b8f-d343318cd8ab")
+		)
+		(pin "L6"
+			(uuid "f1752a1d-84fa-4f2b-93dd-0f4ab51aa783")
+		)
+		(pin "E4"
+			(uuid "8b5dec30-1d2c-45cc-b637-bf29aecb0d9b")
+		)
+		(pin "C12"
+			(uuid "73792b70-0f4d-4e0d-a2c2-3cf20f433fc8")
+		)
+		(pin "C2"
+			(uuid "82cebe65-f79c-4cc5-88dc-41e43c192cd0")
+		)
+		(pin "H8"
+			(uuid "c8767bc1-51bd-4768-8308-39e7ba7ea8a5")
+		)
+		(pin "B6"
+			(uuid "b268921b-7fd6-48d1-882c-95a516f17718")
+		)
+		(pin "B5"
+			(uuid "d76186e2-97f1-44de-9502-c80565df37f7")
+		)
+		(pin "H4"
+			(uuid "c75d1381-4c0a-42ef-9bb0-561b8a6f6bee")
+		)
+		(pin "B7"
+			(uuid "328b2ecf-5576-4802-bbda-c2375fa33d0b")
+		)
+		(pin "L3"
+			(uuid "aeba478c-ad2a-4d86-9173-ff487f189092")
+		)
+		(pin "M9"
+			(uuid "683eba2e-d47b-40c2-8094-07dd0013d5e3")
+		)
+		(pin "G4"
+			(uuid "a9970271-561b-40d6-ad27-3be57801a607")
+		)
+		(pin "G5"
+			(uuid "ad526198-e6bb-4ebc-928a-e6457c549b03")
+		)
+		(pin "G12"
+			(uuid "806d113c-af86-4f88-8713-46cc45fb2ec6")
+		)
+		(pin "M7"
+			(uuid "efd452e7-858e-47a1-b806-588ca5aabe33")
+		)
+		(pin "J6"
+			(uuid "f68864f9-2a57-4f29-98c5-384132b6f8b7")
+		)
+		(pin "G6"
+			(uuid "a5f630a1-5f04-4747-b026-ddb8c0606f7f")
+		)
+		(pin "J10"
+			(uuid "5a090d45-1490-4156-b1a8-94a48a6e8967")
+		)
+		(pin "K4"
+			(uuid "60755c52-60e0-4277-a4de-5617f005a8cb")
+		)
+		(pin "C11"
+			(uuid "032303d4-2f35-4f5f-9174-9b5a41f0981d")
+		)
+		(pin "B3"
+			(uuid "08357bfe-a88f-4dbe-bb6a-a6de91bc36ab")
+		)
+		(pin "H11"
+			(uuid "fb6c1157-8e62-4325-8363-e89475f57f7e")
+		)
+		(pin "F8"
+			(uuid "cfe1aac9-a15d-4374-a694-64f87cad9c5c")
+		)
+		(pin "B2"
+			(uuid "4746b081-df59-4de9-8bbf-5f3633b74b82")
+		)
+		(pin "C7"
+			(uuid "06c5eb1f-3129-4a4c-9ef5-02aaebae941f")
+		)
+		(pin "L1"
+			(uuid "958de41a-25e4-4f9d-b730-b0deda53dacb")
+		)
+		(pin "H10"
+			(uuid "517ef880-94cf-4835-9526-25659eb02a36")
+		)
+		(pin "F3"
+			(uuid "201b914d-c68c-41ff-aec4-024d59e78189")
+		)
+		(pin "M10"
+			(uuid "cba4b5f1-b798-41c1-b17b-086dc04c2119")
+		)
+		(pin "K5"
+			(uuid "ad8860bf-3395-4e4d-8695-a253c8007b16")
+		)
+		(pin "F2"
+			(uuid "a90df863-7148-4a00-9f56-aecbaadff0a3")
+		)
+		(pin "K1"
+			(uuid "0c3a6692-0fa2-48d8-be12-9a718b34184d")
+		)
+		(pin "F9"
+			(uuid "a3c28e9a-970b-41b8-bb6f-ad5866fd3d8d")
+		)
+		(pin "D4"
+			(uuid "0c0b9bc6-32e8-48f9-bc07-ca43edbadae4")
+		)
+		(pin "B12"
+			(uuid "0a88cb76-8966-4639-a3db-4b083b37b2c5")
+		)
+		(pin "E8"
+			(uuid "45a3e102-9656-4deb-96c5-60415ac42cba")
+		)
+		(pin "M6"
+			(uuid "f5ee4520-7e71-4d73-88ad-5b08ea64cffd")
+		)
+		(pin "E6"
+			(uuid "f4e53116-6bc3-4d79-a6af-33f53bdd5298")
+		)
+		(pin "M12"
+			(uuid "e9271ab0-c63f-45da-8403-63c955bb7606")
+		)
+		(pin "E7"
+			(uuid "18fe8883-0aa3-4602-8134-9572a9a2d776")
+		)
+		(pin "J2"
+			(uuid "d7a864f3-407d-4888-a6cd-dc4519f52f39")
+		)
+		(pin "G1"
+			(uuid "0e231e5d-a5e9-4aab-a5fe-9f9b29bf3b9f")
+		)
+		(pin "J8"
+			(uuid "6829f85b-d93a-410a-93af-596911407f3b")
+		)
+		(pin "J7"
+			(uuid "8df470ec-dd92-4eb1-9757-3921fe29d97e")
+		)
+		(pin "G3"
+			(uuid "883bd994-b982-4c60-ae6b-1568f302700a")
+		)
+		(pin "M5"
+			(uuid "13c87ad8-263b-48cc-bed9-c70f470ca549")
+		)
+		(pin "J1"
+			(uuid "f12dbd4f-e9af-4099-bc34-21bcf8c78a26")
+		)
+		(pin "E9"
+			(uuid "209a89d1-40b8-4f8c-ac99-0f536c64bd5f")
+		)
+		(pin "A10"
+			(uuid "23276d70-1477-4a20-884b-fb8a1a28bbc8")
+		)
+		(instances
+			(project "ZedBoard_SDR_Card"
+				(path "/e75cae81-aecf-4ebf-b5f6-9fca8f7c6a75"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CustomSymbols:AD9361BBCZ")
+		(at 52.07 127 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e5dec100-e5f8-4c38-81ae-157731922fc1")
+		(property "Reference" "U1"
+			(at 52.07 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AD9361BBCZ"
+			(at 52.07 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "AD9361BBCZ:BGA144C80P12X12_1000X1000X170"
+			(at 56.896 21.336 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RF Agile Transceiver"
+			(at 42.926 16.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Analog Devices"
+			(at 40.894 11.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "AD9361BBCZ"
+			(at 39.37 13.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "CSPBGA -144 Analog Devices"
+			(at 47.498 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/AD9361BBCZ/Analog+Devices/view-part/"
+			(at 69.85 23.622 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "H2"
+			(uuid "a0ca3dec-6154-401f-ab61-2c3f2b40d579")
+		)
+		(pin "L2"
+			(uuid "0706b7fe-14ac-4ac7-9f23-ba2c2d35bc7d")
+		)
+		(pin "J4"
+			(uuid "207ea202-ded3-4f45-a09d-91c0be0b4009")
+		)
+		(pin "H9"
+			(uuid "5c483ae1-294f-4dec-a808-a4169b32b53f")
+		)
+		(pin "J3"
+			(uuid "124e7ccb-37c4-4a61-aa9f-df0d6dea1fbe")
+		)
+		(pin "H1"
+			(uuid "b5b8f90a-0219-480a-95ad-a8eb8cad357b")
+		)
+		(pin "D2"
+			(uuid "e66df4a1-a781-4bcf-936b-1b29985a32ac")
+		)
+		(pin "E5"
+			(uuid "d14d1280-8e24-41d9-ac72-2e48e395a6f0")
+		)
+		(pin "M8"
+			(uuid "bacdb7b5-b9d1-4c8b-9f1c-444fb941b2e5")
+		)
+		(pin "G11"
+			(uuid "8671fa55-39c6-4a53-b9e7-85ff67ec3443")
+		)
+		(pin "G7"
+			(uuid "361894f0-ec93-41d9-bee8-8e1009690664")
+		)
+		(pin "K2"
+			(uuid "0edbed18-466e-4cec-8f8c-26b5130c1f07")
+		)
+		(pin "F12"
+			(uuid "c0ca09f6-a900-4a7a-b24f-cdffa200cdbe")
+		)
+		(pin "D5"
+			(uuid "1bfcff39-8369-408f-9d50-413e355b6408")
+		)
+		(pin "D9"
+			(uuid "3c06518b-4e74-4b1f-a7b4-5b65dce8b87e")
+		)
+		(pin "L8"
+			(uuid "e700a799-65f0-4bbf-aa06-478b89f98304")
+		)
+		(pin "A7"
+			(uuid "3acb9342-3763-4c26-9e59-b54440c8e540")
+		)
+		(pin "A5"
+			(uuid "96b138f4-447d-4a87-bfbb-49034d06aaa3")
+		)
+		(pin "A2"
+			(uuid "46f2f6da-9fc2-42a9-9ae8-6b88149528d5")
+		)
+		(pin "A1"
+			(uuid "4277a9c8-d076-400e-a793-bf50dfb4c20c")
+		)
+		(pin "L11"
+			(uuid "ffe2d5b9-e7c2-435c-ab2a-4142e9950416")
+		)
+		(pin "C6"
+			(uuid "db381473-649f-4842-af79-e28fc50cb641")
+		)
+		(pin "D1"
+			(uuid "e0b93189-b670-4d27-9526-ae27d624ccd8")
+		)
+		(pin "D6"
+			(uuid "7f956c81-a107-41c3-aa3f-60a058e6ea36")
+		)
+		(pin "B11"
+			(uuid "d3e2742d-09ba-468a-9555-825d2f934881")
+		)
+		(pin "M2"
+			(uuid "1b193501-787a-4533-8019-622dac088049")
+		)
+		(pin "E11"
+			(uuid "f2c87815-05da-48f2-8db1-a773c16917ad")
+		)
+		(pin "L10"
+			(uuid "a8f02a3c-8291-42ca-8a69-2c347d9b022d")
+		)
+		(pin "L9"
+			(uuid "7f7e7712-6abd-4bfa-983a-90e5384c76e3")
+		)
+		(pin "G2"
+			(uuid "8db4e69d-4c08-46c6-95cc-3b0028d8a235")
+		)
+		(pin "L4"
+			(uuid "1b98bb67-62a9-4f43-ac01-82469186c66d")
+		)
+		(pin "F6"
+			(uuid "ccfd41a8-1b29-4fa6-a16c-7a1c1f8bc0fd")
+		)
+		(pin "H3"
+			(uuid "1c960c85-816b-4417-a591-383708072162")
+		)
+		(pin "B4"
+			(uuid "8024c1b3-3b67-42ee-ac2b-1dfc5862ead2")
+		)
+		(pin "K3"
+			(uuid "499cf6e3-ed43-4a66-8964-d57d1d8653c6")
+		)
+		(pin "C3"
+			(uuid "239949a3-e199-4d52-9a32-b04e737d9548")
+		)
+		(pin "C8"
+			(uuid "312a1044-dd9e-49ec-bb23-53ab08bbf6db")
+		)
+		(pin "F4"
+			(uuid "601995ec-98be-4f24-97a1-89646bfe76ed")
+		)
+		(pin "J9"
+			(uuid "b628e0e2-b65c-4d30-9462-26bc6d644774")
+		)
+		(pin "M1"
+			(uuid "8a791a9e-bbec-4cb4-8c52-d25b7a6ba3d7")
+		)
+		(pin "F10"
+			(uuid "a274ec70-a421-4b27-a605-2adb7e03e6fc")
+		)
+		(pin "E10"
+			(uuid "008db843-2292-4a06-9645-5c175567c033")
+		)
+		(pin "K9"
+			(uuid "533fd963-d879-4364-a7d4-3b08b0974ca0")
+		)
+		(pin "L12"
+			(uuid "e6689c31-6160-435f-86bf-37bd01631da7")
+		)
+		(pin "K11"
+			(uuid "d4a614ee-4446-4d50-a1d5-d9b0dc232bd9")
+		)
+		(pin "H5"
+			(uuid "5af93b9e-f7ab-486b-9038-9e8f03213289")
+		)
+		(pin "H12"
+			(uuid "5367021d-62df-4205-affc-c8fea88cc108")
+		)
+		(pin "J5"
+			(uuid "48d4af52-e39d-436e-8c90-c4d264897be6")
+		)
+		(pin "M11"
+			(uuid "bc6f44c6-26fa-4d23-9048-6b31226cf90a")
+		)
+		(pin "M4"
+			(uuid "120c450c-0736-42d2-9c56-d10239212f05")
+		)
+		(pin "E12"
+			(uuid "8529225d-464f-429b-b059-4ed938ce2794")
+		)
+		(pin "A11"
+			(uuid "59ef6507-3d56-445e-946a-0b744689cff2")
+		)
+		(pin "E3"
+			(uuid "0fc071eb-2c1d-4cc7-ac9f-9b3af55c0ea5")
+		)
+		(pin "A4"
+			(uuid "95351b32-2abd-4210-b23b-bb831821f1b0")
+		)
+		(pin "F11"
+			(uuid "6bad06d4-b8c6-4e74-a264-c515d17c16b3")
+		)
+		(pin "B1"
+			(uuid "9d5afea6-39c3-40ff-bd94-9c742ae860e1")
+		)
+		(pin "H6"
+			(uuid "f1dc29e7-ec97-4fba-b8d7-379de01698a6")
+		)
+		(pin "D10"
+			(uuid "64891946-e833-424c-82b0-db3a36dd59e4")
+		)
+		(pin "B10"
+			(uuid "eb2c3c4b-3640-4f30-962a-56ec65605d1d")
+		)
+		(pin "G8"
+			(uuid "bead674b-181f-41af-9f6b-755fed899adf")
+		)
+		(pin "E2"
+			(uuid "b1b0b3ae-1dbe-4537-b8cc-20e7d468837f")
+		)
+		(pin "C5"
+			(uuid "0cf8274c-cfe8-46e1-a5c0-cf24d34f2ae6")
+		)
+		(pin "A6"
+			(uuid "4ca3a421-0db3-46c7-9cc9-c415e562f2d7")
+		)
+		(pin "F5"
+			(uuid "4aae5809-eb1e-40fb-bd63-88db8fa1efba")
+		)
+		(pin "D8"
+			(uuid "2b1665d8-3799-4051-bba1-68a41d47fe43")
+		)
+		(pin "G9"
+			(uuid "bf1aabe4-4e5f-413c-8d66-2293a1f1190d")
+		)
+		(pin "K10"
+			(uuid "324c7fb2-0fb2-4f5b-86e3-57ebd06d55f3")
+		)
+		(pin "A12"
+			(uuid "e3f13d42-6bfe-4fb1-8298-e118d845d489")
+		)
+		(pin "K8"
+			(uuid "2c5212b6-7d9d-4670-9a47-bb4fe40aba68")
+		)
+		(pin "K7"
+			(uuid "dede4213-b895-4272-b0c1-fc4fbc6c264c")
+		)
+		(pin "K12"
+			(uuid "65f6606a-084a-4663-a5a0-6b012b0cc023")
+		)
+		(pin "C9"
+			(uuid "53998e95-065d-436f-b569-dfc580025bbc")
+		)
+		(pin "C10"
+			(uuid "1ac2e755-dcdc-4f03-8027-a5ae1585532f")
+		)
+		(pin "C1"
+			(uuid "6a88df06-3849-4c46-9986-64a862aeb267")
+		)
+		(pin "A9"
+			(uuid "81b32933-bda2-4f73-bfd1-50afef3ecc24")
+		)
+		(pin "A8"
+			(uuid "1e1091a8-b408-427d-b561-e484bce7aa88")
+		)
+		(pin "L7"
+			(uuid "992b4e24-c551-448a-ab5a-e35ce466a35c")
+		)
+		(pin "E1"
+			(uuid "29988b17-f663-4512-a64a-3e479616bdda")
+		)
+		(pin "K6"
+			(uuid "13d846b1-6f44-49ab-8af7-8864c11e3bcc")
+		)
+		(pin "F7"
+			(uuid "408d99f0-fdef-4e5a-b122-cad7e5780cad")
+		)
+		(pin "D3"
+			(uuid "4e7a104d-7ef4-40eb-92a9-0b30a3feae11")
+		)
+		(pin "D11"
+			(uuid "7282dd18-bc14-44e3-85b0-cbf6b0c9588d")
+		)
+		(pin "B9"
+			(uuid "768d54e3-f50f-429c-b24f-998b23f56780")
+		)
+		(pin "B8"
+			(uuid "31989050-b96b-4467-b7d1-f43d94a8266a")
+		)
+		(pin "L5"
+			(uuid "55dfd455-4fad-41e3-9b68-5cfb54ca1cda")
+		)
+		(pin "F1"
+			(uuid "52db564b-8e35-46eb-91c6-5b2f89056dd3")
+		)
+		(pin "J12"
+			(uuid "bb04a388-c850-497b-b420-6112467c60d0")
+		)
+		(pin "G10"
+			(uuid "eae1d883-2d89-42c8-9d87-9af9ec140387")
+		)
+		(pin "H7"
+			(uuid "8e317eb8-8ee4-4d1d-9cd5-b4250b8aaea7")
+		)
+		(pin "J11"
+			(uuid "66d0f603-506f-4a84-b09d-07d20c39e65e")
+		)
+		(pin "D12"
+			(uuid "400aa975-6de5-4568-acb3-dfc9a5124b8a")
+		)
+		(pin "D7"
+			(uuid "bd205fc0-2f90-42ce-b4ac-159f7b508dae")
+		)
+		(pin "C4"
+			(uuid "0cf5e98d-2bda-4514-8b8f-d343318cd8ab")
+		)
+		(pin "L6"
+			(uuid "f1752a1d-84fa-4f2b-93dd-0f4ab51aa783")
+		)
+		(pin "E4"
+			(uuid "8b5dec30-1d2c-45cc-b637-bf29aecb0d9b")
+		)
+		(pin "C12"
+			(uuid "73792b70-0f4d-4e0d-a2c2-3cf20f433fc8")
+		)
+		(pin "C2"
+			(uuid "82cebe65-f79c-4cc5-88dc-41e43c192cd0")
+		)
+		(pin "H8"
+			(uuid "c8767bc1-51bd-4768-8308-39e7ba7ea8a5")
+		)
+		(pin "B6"
+			(uuid "b268921b-7fd6-48d1-882c-95a516f17718")
+		)
+		(pin "B5"
+			(uuid "d76186e2-97f1-44de-9502-c80565df37f7")
+		)
+		(pin "H4"
+			(uuid "c75d1381-4c0a-42ef-9bb0-561b8a6f6bee")
+		)
+		(pin "B7"
+			(uuid "328b2ecf-5576-4802-bbda-c2375fa33d0b")
+		)
+		(pin "L3"
+			(uuid "aeba478c-ad2a-4d86-9173-ff487f189092")
+		)
+		(pin "M9"
+			(uuid "683eba2e-d47b-40c2-8094-07dd0013d5e3")
+		)
+		(pin "G4"
+			(uuid "a9970271-561b-40d6-ad27-3be57801a607")
+		)
+		(pin "G5"
+			(uuid "ad526198-e6bb-4ebc-928a-e6457c549b03")
+		)
+		(pin "G12"
+			(uuid "806d113c-af86-4f88-8713-46cc45fb2ec6")
+		)
+		(pin "M7"
+			(uuid "efd452e7-858e-47a1-b806-588ca5aabe33")
+		)
+		(pin "J6"
+			(uuid "f68864f9-2a57-4f29-98c5-384132b6f8b7")
+		)
+		(pin "G6"
+			(uuid "a5f630a1-5f04-4747-b026-ddb8c0606f7f")
+		)
+		(pin "J10"
+			(uuid "5a090d45-1490-4156-b1a8-94a48a6e8967")
+		)
+		(pin "K4"
+			(uuid "60755c52-60e0-4277-a4de-5617f005a8cb")
+		)
+		(pin "C11"
+			(uuid "032303d4-2f35-4f5f-9174-9b5a41f0981d")
+		)
+		(pin "B3"
+			(uuid "08357bfe-a88f-4dbe-bb6a-a6de91bc36ab")
+		)
+		(pin "H11"
+			(uuid "fb6c1157-8e62-4325-8363-e89475f57f7e")
+		)
+		(pin "F8"
+			(uuid "cfe1aac9-a15d-4374-a694-64f87cad9c5c")
+		)
+		(pin "B2"
+			(uuid "4746b081-df59-4de9-8bbf-5f3633b74b82")
+		)
+		(pin "C7"
+			(uuid "06c5eb1f-3129-4a4c-9ef5-02aaebae941f")
+		)
+		(pin "L1"
+			(uuid "958de41a-25e4-4f9d-b730-b0deda53dacb")
+		)
+		(pin "H10"
+			(uuid "517ef880-94cf-4835-9526-25659eb02a36")
+		)
+		(pin "F3"
+			(uuid "201b914d-c68c-41ff-aec4-024d59e78189")
+		)
+		(pin "M10"
+			(uuid "cba4b5f1-b798-41c1-b17b-086dc04c2119")
+		)
+		(pin "K5"
+			(uuid "ad8860bf-3395-4e4d-8695-a253c8007b16")
+		)
+		(pin "F2"
+			(uuid "a90df863-7148-4a00-9f56-aecbaadff0a3")
+		)
+		(pin "K1"
+			(uuid "0c3a6692-0fa2-48d8-be12-9a718b34184d")
+		)
+		(pin "F9"
+			(uuid "a3c28e9a-970b-41b8-bb6f-ad5866fd3d8d")
+		)
+		(pin "D4"
+			(uuid "0c0b9bc6-32e8-48f9-bc07-ca43edbadae4")
+		)
+		(pin "B12"
+			(uuid "0a88cb76-8966-4639-a3db-4b083b37b2c5")
+		)
+		(pin "E8"
+			(uuid "45a3e102-9656-4deb-96c5-60415ac42cba")
+		)
+		(pin "M6"
+			(uuid "f5ee4520-7e71-4d73-88ad-5b08ea64cffd")
+		)
+		(pin "E6"
+			(uuid "f4e53116-6bc3-4d79-a6af-33f53bdd5298")
+		)
+		(pin "M12"
+			(uuid "e9271ab0-c63f-45da-8403-63c955bb7606")
+		)
+		(pin "E7"
+			(uuid "18fe8883-0aa3-4602-8134-9572a9a2d776")
+		)
+		(pin "J2"
+			(uuid "d7a864f3-407d-4888-a6cd-dc4519f52f39")
+		)
+		(pin "G1"
+			(uuid "0e231e5d-a5e9-4aab-a5fe-9f9b29bf3b9f")
+		)
+		(pin "J8"
+			(uuid "6829f85b-d93a-410a-93af-596911407f3b")
+		)
+		(pin "J7"
+			(uuid "8df470ec-dd92-4eb1-9757-3921fe29d97e")
+		)
+		(pin "G3"
+			(uuid "883bd994-b982-4c60-ae6b-1568f302700a")
+		)
+		(pin "M5"
+			(uuid "13c87ad8-263b-48cc-bed9-c70f470ca549")
+		)
+		(pin "J1"
+			(uuid "f12dbd4f-e9af-4099-bc34-21bcf8c78a26")
+		)
+		(pin "E9"
+			(uuid "209a89d1-40b8-4f8c-ac99-0f536c64bd5f")
+		)
+		(pin "A10"
+			(uuid "23276d70-1477-4a20-884b-fb8a1a28bbc8")
+		)
+		(instances
+			(project "ZedBoard_SDR_Card"
+				(path "/e75cae81-aecf-4ebf-b5f6-9fca8f7c6a75"
+					(reference "U1")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "2")
+		)
+	)
+)

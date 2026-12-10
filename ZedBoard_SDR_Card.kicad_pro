@@ -663,6 +663,11 @@
         "filename": "ZedBoard_SDR_Card.kicad_sch",
         "name": "ZedBoard_SDR_Card",
         "uuid": "35a844bc-bdf7-4a49-8ac5-497b3c457243"
+      },
+      {
+        "filename": "radio.kicad_sch",
+        "name": "Radio",
+        "uuid": "e75cae81-aecf-4ebf-b5f6-9fca8f7c6a75"
       }
     ],
     "used_designators": "#PWR1-11,J1,R1-4,U1",
@@ -672,6 +677,10 @@
     [
       "35a844bc-bdf7-4a49-8ac5-497b3c457243",
       "ZedBoard_SDR_Card"
+    ],
+    [
+      "e75cae81-aecf-4ebf-b5f6-9fca8f7c6a75",
+      "Radio"
     ]
   ],
   "text_variables": {},
